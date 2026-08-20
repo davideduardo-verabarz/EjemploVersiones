@@ -7,7 +7,7 @@ package principal;
 /**
  * Integrantes:
  * Vera barz david eduardo.
- * 
+ * Cuello Lucas
  */
 public class EjemploVersiones {
 
