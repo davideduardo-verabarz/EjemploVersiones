@@ -4,15 +4,15 @@
  */
 package principal;
 
-/** Integrantes: 
-    Vera barz david eduardo.
- 
+/**
+ * Integrantes:
+ * Vera barz david eduardo.
+ * 
  */
 public class EjemploVersiones {
 
-
     public static void main(String[] args) {
-       
+        // hola!
     }
-    
+
 }
